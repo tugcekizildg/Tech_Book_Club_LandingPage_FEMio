@@ -1,0 +1,14 @@
+<script setup lang="ts">
+import FooterSection from '../components/FooterSection.vue';
+</script>
+
+<template>
+  <main>
+    <slot></slot>
+  </main>
+  <footer>
+    <FooterSection />
+  </footer>
+</template>
+
+<style scoped></style>
